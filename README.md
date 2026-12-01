@@ -1,6 +1,7 @@
-[vaimnetervis.docx](https://github.com/user-attachments/files/35663970/vaimnetervis.docx)
-[psyhho.docx](https://github.com/user-attachments/files/35663875/psyhho.docx)
-[Töötukassa loengu kokkuvõte.docx](https://github.com/user-attachments/files/35663399/Tootukassa.loengu.kokkuvote.docx)
+[Töötukassa loengu kokkuvõte.docx](https://github.com/user-attachments/files/35664363/Tootukassa.loengu.kokkuvote.docx)
+[psyhho.docx](https://github.com/user-attachments/files/35664362/psyhho.docx)
+[vaimnetervis.docx](https://github.com/user-attachments/files/35664360/vaimnetervis.docx)
+
 # pille-ained67
 # Tere! Olen Andri 👋
 
