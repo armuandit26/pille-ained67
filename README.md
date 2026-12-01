@@ -1,3 +1,4 @@
+[psyhho.docx](https://github.com/user-attachments/files/35663875/psyhho.docx)
 [Töötukassa loengu kokkuvõte.docx](https://github.com/user-attachments/files/35663399/Tootukassa.loengu.kokkuvote.docx)
 # pille-ained67
 # Tere! Olen Andri 👋
